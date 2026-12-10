@@ -1,0 +1,24 @@
+﻿ENVIRONNEMENT
+Java : openjdk version "21.0.13" (compilation Maven release 17)
+Maven : 3.9.11
+CXF : 4.0.3
+
+COMPILATION
+Commande executee : mvn -Dmaven.repo.local=.m2/repository -q clean package
+Resultat : SUCCES (code retour 0)
+
+SERVICE NON SECURISE (port 8081 temporaire: le port 8080 etait deja occupe)
+WSDL HTTP : 200
+FindPerson(P-001) : HTTP 200, P-001 / Ada Lovelace / 36, sans Fault
+SayHello(Karim) : HTTP 200, Bonjour, Karim, sans Fault
+Client Java : Bonjour, ClientJava ; Ada Lovelace
+
+SERVICE SECURISE (port 8081 temporaire)
+Sans UsernameToken : HTTP 500 avec SOAP Fault SecurityError
+Avec UsernameToken student / secret123 (PasswordText) : HTTP 200, Bonjour, Karim
+
+LIMITES D'EXECUTION
+SoapUI 5.10.1 installe : deux tests manuels du service non securise sur le port 8080 ont reussi. Captures dans livrables/screenshots/ : SayHello(Karim) -> Bonjour, Karim; FindPerson(5) -> id 5, Ada Lovelace, 36 ans.
+Port TCP 8080 occupe par ApplicationWebServer, qui retourne 404 sur les chemins du TP; le service a ete lance sur 8081 pendant les tests. Les sources finales conservent le port 8080 demande.
+WSDL securise : HTTP 200, expose SayHello et FindPerson (verification a 8081 temporaire).
+

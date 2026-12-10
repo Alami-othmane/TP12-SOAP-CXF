@@ -1,0 +1,1 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:SayHelloResponse xmlns:ns2="http://api.cxf.acme.com/"><greeting>Bonjour, Karim</greeting></ns2:SayHelloResponse></soap:Body></soap:Envelope>

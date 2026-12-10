@@ -1,0 +1,15 @@
+target/
+.m2/
+.tools/
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+*.class

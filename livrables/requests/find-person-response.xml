@@ -1,0 +1,1 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:FindPersonResponse xmlns:ns2="http://api.cxf.acme.com/"><person><ns2:age>36</ns2:age><ns2:id>P-001</ns2:id><ns2:name>Ada Lovelace</ns2:name></person></ns2:FindPersonResponse></soap:Body></soap:Envelope>
